@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinese every day: the plan</title>
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=Schibsted+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141112);--ink:light-dark(#1a1614,#f3eeea);--mut:light-dark(#6d625c,#ab9f98);--card:light-dark(#f5f1ee,#211c1c);--line:light-dark(#e7dfd9,#352e2d);--red:#b42318;--red2:light-dark(#b42318,#ff6b5e);--ok:light-dark(#17734f,#4fd39b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:var(--red2)}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,36px)}
+h3{font-size:19px}
+.zh{font-family:"Noto Sans SC",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{background:var(--red);color:#fff;padding:36px 0 40px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr}}
+header h1{font-size:clamp(36px,6vw,54px);margin-bottom:12px}
+header p{margin:0 0 12px;font-size:18px;max-width:52ch;color:#ffe3df}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:14px;background:#fff;color:var(--red);font-weight:800;font-size:18px;text-decoration:none}
+.daycard{background:#fff;color:#1a1614;border-radius:18px;padding:8px 18px}
+.slot{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-top:1px solid #eee3dd}
+.slot:first-child{border-top:0}
+.slot em{font-style:normal;font-weight:700;color:var(--red);font-size:14px}
+.slot b{display:block;font-size:17px}
+.slot span{color:#6d625c;font-size:14px}
+.slot small{color:#6d625c;font-size:14px;white-space:nowrap}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-block:12px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;flex:none}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.box{background:var(--card);border-radius:14px;padding:18px 20px}
+.box p{margin:.4em 0 0}
+.box .ev{font-size:14px;color:var(--mut);margin-top:8px}
+ol.steps{padding-left:22px;margin:0;display:grid;gap:10px;max-width:70ch}
+.timeline{display:grid;gap:10px;margin-top:10px}
+.tl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border-radius:14px;padding:14px 18px}
+.tl b{color:var(--red2)}
+@media(max-width:520px){.tl{grid-template-columns:1fr;gap:4px}}
+.faq details{background:var(--card);border-radius:12px;padding:0 16px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+.faq details p{margin:0 0 14px}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:12px;overflow:hidden;margin-top:14px}
+td,th{border-bottom:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
+.note{border-left:4px solid var(--red2);padding:10px 16px;background:var(--card);border-radius:6px;max-width:75ch}
+footer{padding:30px 0 60px;color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div>
+  <h1>Mandarin, the simple version</h1>
+  <p>One app and your Anki deck. Four small slots a day, each tied to something you already do. No other apps, no links to follow, nothing to decide.</p>
+  <a class="cta" href="./">Open the app</a>
+ </div>
+ <div class="daycard" aria-label="Your day">
+  <div class="slot"><em>Bus to work</em><div><b>Anki</b><span>10 new cards, like now. Tick it in the app.</span></div><small>~15 min</small></div>
+  <div class="slot"><em>At work</em><div><b>Quiet rounds</b><span>2-minute rounds while you wait. No sound.</span></div><small>2–45 min</small></div>
+  <div class="slot"><em>Way home</em><div><b>Listening</b><span>Press play, phone in pocket</span></div><small>~14 min</small></div>
+  <div class="slot"><em>Before bed</em><div><b>Speak</b><span>Tones by ear, say it, shadowing</span></div><small>~7 min</small></div>
+  <div class="slot"><em>Once a week</em><div><b>Chat with her</b><span>Topic and sentences are in the app</span></div><small>5–10 min</small></div>
+ </div>
+</div></header>
+
+<nav><div class="wrap"><a href="#setup">Setup</a><a href="#slots">What each slot does</a><a href="#why">Why it works</a><a href="#expect">What to expect</a><a href="#her">With her and her family</a><a href="#help">If something goes wrong</a><a href="#anki">Anki settings</a></div></nav>
+
+<main>
+<section id="setup"><div class="wrap">
+ <h2>Setup: two minutes, once</h2>
+ <ol class="steps">
+  <li><b>On your phone, open the app link in Chrome.</b> No account, no sign-in.</li>
+  <li><b>In Chrome, tap ⋮ and choose "Add to Home screen" or "Install app".</b> Now it opens like any other app, and works with a bad connection too.</li>
+  <li><b>Keep Anki exactly as it is, and tick it in the app</b> after your new cards. The app counts those days to know which words you have, so it never uses words you haven't met. If it's off, fix it under Progress → "Where are you in Anki?"</li>
+  <li><b>Now and then, copy a backup code</b> under Progress → Backup and keep it in a note. Your progress lives on your phone, and the code moves it to a new one.</li>
+ </ol>
+ <p class="note">That's everything. HelloChinese, Du Chinese, the grammar wiki and the Saturday reading list are no longer part of the plan. The app covers grammar, listening, speaking and reading with the words from your deck. Words your deck doesn't have, like 叔叔 and 阿姨, get their own short card the first time they come up.</p>
+</div></section>
+
+<section id="slots"><div class="wrap">
+ <h2>What each slot does</h2>
+ <div class="grid">
+  <div class="box"><h3>Quiet rounds (at work)</h3><p>Seven quick exercises per round: build a sentence from word tiles, type it in pinyin, pick the right tones, fill a gap, read and understand. New grammar arrives as one short card, then you use it straight away. Only words from Anki lessons you've reached. Goal: 8 rounds. More is great, one is enough on a bad day.</p></div>
+  <div class="box"><h3>Listening (way home)</h3><p>A fresh 12–15 minute episode every day, built from your words: a dialogue line by line with English, then at full speed. Then "say it in Chinese" prompts: you hear English, answer in your head, hear the answer twice. Then a dialogue you already know. Works with the screen off.</p></div>
+  <div class="box"><h3>Speak (before bed)</h3><p>12 tone questions by ear: you hear a word in different voices and pick its tone pair. Then 6 sentences: you see English, say it out loud, then hear her say it and repeat. Then shadow the day's dialogue line by line.</p></div>
+  <div class="box"><h3>Talk with Claude (any time)</h3><p>Role-play in Chinese with only the words you know: her mom on a video call, her dad at dinner, a waiter, a taxi driver. Pick one and the app copies a ready-made message and opens Claude. Paste it, send, and talk. It corrects you gently. Works with any Claude account, including a free one.</p></div>
+ </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+ <h2>Why it works</h2>
+ <p style="max-width:70ch">Two research reviews went into the design. These are the findings that shaped it, with how strong the evidence is.</p>
+ <div class="grid">
+  <div class="box"><h3>You learn what you practise</h3><p>Building sentences from English beats tapping the right answer. That's why most exercises make you produce Chinese.</p><p class="ev">Strong: retrieval practice and production studies (Dunlosky 2013; Shintani, Li & Ellis 2013).</p></div>
+  <div class="box"><h3>Spaced repetition</h3><p>Every sentence comes back right before you'd forget it, just like Anki does for words.</p><p class="ev">Strong: spacing meta-analyses (Kim & Webb 2022).</p></div>
+  <div class="box"><h3>Tones by ear, two syllables at a time</h3><p>Short daily listening drills raised learners' tone accuracy from 69% to 90% in two weeks. It lasted six months and improved their pronunciation too.</p><p class="ev">Moderate to strong (Wang et al. 1999, 2003; HVPT meta-analysis 2025).</p></div>
+  <div class="box"><h3>Listening you understand</h3><p>Dialogues made only of your words, repeated over days. Audio you mostly don't understand teaches little.</p><p class="ev">Moderate (van Zeeland & Schmitt 2013).</p></div>
+  <div class="box"><h3>Tiny slots tied to habits</h3><p>"When I sit on the bus, I press play" works better than willpower. Habits take about 2 months to stick, and missing a day doesn't break them.</p><p class="ev">Strong (Gollwitzer & Sheeran 2006; Lally 2010).</p></div>
+  <div class="box"><h3>Real feedback from a person</h3><p>Talking with someone who corrects you has large effects. That's the weekly chat and texting her.</p><p class="ev">Moderate (Mackey & Goo 2007).</p></div>
+ </div>
+</div></section>
+
+<section id="expect"><div class="wrap">
+ <h2>What to expect</h2>
+ <p style="max-width:70ch">At about an hour a day, here's an honest picture. Fluent conversation in Mandarin takes years for everyone. Each step below is still something you'll actually use.</p>
+ <div class="timeline">
+  <div class="tl"><b>Early February</b><div>Anki deck finished: 302 words. You can introduce yourself, talk about family, order food, ask prices, times and directions slowly. You understand the slow dialogues in the app.</div></div>
+  <div class="tl"><b>February–March</b><div>No new Anki words, so the app's rounds and listening take over. Chinese New Year greetings for her family. First 10-minute Chinese-only chat with her.</div></div>
+  <div class="tl"><b>By May</b><div>Survival conversations on holiday and slow small talk with patient family. You'll catch familiar sentences in real speech. Next step: an HSK 3 deck in the same format.</div></div>
+ </div>
+</div></section>
+
+<section id="her"><div class="wrap">
+ <h2>With her and her family</h2>
+ <div class="grid">
+  <div class="box"><h3>Weekly chat, 5–10 minutes</h3><p>The app shows this week's card: three things to say and three questions to ask her. Ask her to speak 普通话 slowly and to correct your tones.</p></div>
+  <div class="box"><h3>Tone check</h3><p>Once a week, say four of your Anki words without telling her which ones. She writes down the tones she hears. Any mismatch shows you what to practise.</p></div>
+  <div class="box"><h3>Text her</h3><p>The app suggests one message a day that you can copy into WeChat. If her reply loses you, paste it in: "Break it down" shows each word with pinyin and meaning right away, and "Ask Claude" gets you a translation and two replies you could send.</p></div>
+  <div class="box"><h3>Family basics</h3><p>Call her parents <span class="zh">叔叔</span> (uncle) and <span class="zh">阿姨</span> (auntie), and use <span class="zh">您</span>. Praise the food. When they compliment your Chinese, say <span class="zh">没有没有</span>. If older relatives mostly speak a local language such as Teochew (<span class="zh">潮汕话</span>), ask her for two greetings in it: they go a long way.</p></div>
+ </div>
+</div></section>
+
+<section id="help" class="faq"><div class="wrap">
+ <h2>If something goes wrong</h2>
+ <details><summary>I missed days, or only did half</summary><p>Nothing is skipped or lost. The app has no fixed daily lessons: it keeps a queue and carries on where you stopped. Reviews you missed wait for you, but every round still brings two or three new sentences, so a backlog never buries you. A listening episode only counts once you've heard three quarters of it; if you stop earlier, you get the same dialogue again. Streak freezes cover missed days automatically (you start with one and earn one every 7 days, up to 3). In Anki, do what's due, even if it's a lot, and never reset the deck. If you skip Anki, don't tick it: the app waits for you.</p></details>
+ <details><summary>The app uses words I haven't seen yet, or feels too easy</summary><p>Words outside your deck always get a "New word" card first. If deck words show up that you haven't had, or the app lags behind, go to Progress → "Where are you in Anki?" and set the lesson your newest cards come from. The lesson number is on the back of every card.</p></details>
+ <details><summary>Anki takes more than 20 minutes</summary><p>Set New cards/day to 0 for a few days and only do reviews, and don't tick Anki in the app on those days (no new words came in). Go back to 10 when a day's reviews take under 15 minutes.</p></details>
+ <details><summary>Audio doesn't load or play</summary><p>The first listening or speaking session downloads the audio (about 40 MB), so use Wi-Fi the first time. After that, your phone usually keeps it. Turn up media volume, not the ringer.</p></details>
+ <details><summary>Claude opens but the message box is empty</summary><p>The app copied the message for you. Tap the message box, hold, choose Paste, then send. If Claude asks you to sign in, use any account you like: the app doesn't depend on it.</p></details>
+ <details><summary>New phone, or the app lost my progress</summary><p>Open the app on the new phone, go to Progress → Backup → Restore and paste your latest backup code. Progress is stored in Chrome on your phone, so clearing Chrome's site data deletes it.</p></details>
+ <details><summary>I want more</summary><p>Raise the daily goal under Progress, or chat with Claude at work. It works silently. When the deck is done, ask Claude for an HSK 3 deck in the same format.</p></details>
+</div></section>
+
+<section id="anki"><div class="wrap">
+ <h2>Anki settings (unchanged)</h2>
+ <table>
+  <tbody>
+   <tr><td>New cards/day</td><td>10</td></tr>
+   <tr><td>Maximum reviews/day</td><td>9999</td></tr>
+   <tr><td>Bury new, review and interday learning siblings</td><td>All on</td></tr>
+   <tr><td>FSRS · desired retention</td><td>On · 0.90</td></tr>
+  </tbody>
+ </table>
+ <p style="max-width:70ch">Use only Again and Good. Say every Read card out loud. In the first two months, don't fail a card for a wrong tone alone. The bedtime tone drill takes care of tones.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Updated 13 December 2026. The app follows your Anki deck by counting the days you tick it.</div></footer>
+</body>
+</html>
